@@ -1,0 +1,5 @@
+das; refchan; refstrm; netcode; station; channel; samplerate; gain; implement_time
+BCE8; 1; 1; OR; OSW; CH1; 100; 1; 2023-09-22T18:56:19.000000Z
+BCE8; 2; 1; OR; OSW; CH2; 100; 1; 2023-09-22T18:56:19.000000Z
+BCE8; 3; 1; OR; OSW; CH3; 100; 1; 2023-09-22T18:56:19.000000Z
+BCE8; 4; 1; OR; OSW; CH4; 100; 1; 2023-09-22T18:56:19.000000Z

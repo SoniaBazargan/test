@@ -1,0 +1,3 @@
+rt2ms -d RAW -e
+ 
+rt2ms -d RAW -p parfile.txt -o mseed

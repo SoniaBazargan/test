@@ -1,0 +1,8 @@
+# Ignore large data files
+Infrasound/OSE/
+Infrasound/OSW/
+Infrasound/LOGS/
+Node/sac_out
+Node/sac_out_Nwave
+Node/sac_out_Nwave_org
+Refraction/SegyMAT* 
